@@ -1,49 +1,103 @@
 <div align="center">
 
 # Harrison Knapp
+### Cybersecurity | Detection Engineering | Azure Cloud Security
 
-### Azure Cloud Security • Detection Engineering • DFIR
+**Microsoft Sentinel · Defender XDR · KQL · Threat Hunting · DFIR**
 
-**Microsoft Sentinel & KQL • Azure Security Architecture • Incident Response**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harrison%20Knapp-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harrison-knapp-175aes)
-[![GitHub](https://img.shields.io/badge/GitHub-hknapp518-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hknapp518)
-
-![AZ-500](https://img.shields.io/badge/AZ--500-Azure%20Security-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![SC-200](https://img.shields.io/badge/SC--200-Security%20Operations-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![CySA+](https://img.shields.io/badge/CySA%2B-Security%20Analytics-EA1D2C?style=flat-square)
-![Security+](https://img.shields.io/badge/Security%2B-Cybersecurity-EA1D2C?style=flat-square)
+![AZ-500](https://img.shields.io/badge/AZ--500-Azure_Security-0078D4?style=for-the-badge)
+![SC-200](https://img.shields.io/badge/SC--200-Security_Operations-5C2D91?style=for-the-badge)
+![CySA+](https://img.shields.io/badge/CySA%2B-Security_Analytics-334155?style=for-the-badge)
+![Security+](https://img.shields.io/badge/Security%2B-Cybersecurity-334155?style=for-the-badge)
 
 </div>
 
 ---
 
-## Security Engineering Portfolio
+## About Me
 
-| Project | Description |
-| --- | --- |
-| [**Azure Ransomware Honeypot — DFIR & Detection Engineering**](https://github.com/hknapp518/Azure-SQL-Honeypot-DFIR-) | Built and instrumented an Azure Windows/MySQL honeypot that captured 307 Windows logon events, 239 failed Windows logons, 73 failed MySQL authentications, 152 external MySQL connections, and 112 external root connections. Investigated a ransomware/extortion attack involving 34 destructive SQL operations and 5 high-impact administrative actions in ~3 seconds. Recovered 5,298 synthetic records, eliminated remote `root@'%'` access, hardened the original attack path, and engineered 3 incident-derived Sentinel detections, expanding coverage from 2 authentication rules to 5 enabled analytics. |
-| [**Azure Healthcare Security Landing Zone**](https://github.com/hknapp518/Azure-Healthcare-Security-Landing-Zone) | Designed and validated a healthcare-focused Azure security architecture using Management Groups, Azure Policy, RBAC, hub-spoke networking, NSGs, Private Link, Key Vault, customer-managed encryption keys, centralized logging, and KQL detection. Tested controls, diagnosed policy scope and platform dependency failures, remediated implemented controls, and documented production gaps through a SOC 2/HIPAA security-readiness assessment. |
-| [**Microsoft Purview Data Security & Governance**](https://github.com/hknapp518/Microsoft-Purview-Governance-Lab) | Engineered and tested Microsoft Purview data-protection controls using sensitivity labels, custom Sensitive Information Types, DLP, and policy enforcement. Built a NERC CIP-inspired BCSI scenario that blocks unauthorized external sharing, generates Defender XDR alerts, and streams security telemetry through Azure Event Hub into Splunk for investigation. |
-| [**Splunk Detection Engineering Lab**](https://github.com/hknapp518/Detection-HomeLab) | Built an Active Directory and Splunk lab to investigate simulated RDP brute-force activity and Atomic Red Team local-account creation using Windows security telemetry. |
+Cybersecurity analyst focused on building, investigating and improving security controls across the Microsoft security ecosystem. My portfolio emphasizes evidence-driven detection engineering, cloud security architecture, incident response and automation.
+
+I turn security telemetry into actionable detections, validate controls through hands-on testing, and document both outcomes and limitations.
+
+## Featured Security Engineering Projects
+
+### 01 · [Azure Ransomware Honeypot — DFIR & Detection Engineering](https://github.com/hknapp518/Azure-SQL-Honeypot-DFIR-)
+
+![DFIR](https://img.shields.io/badge/DFIR-Incident_Response-334155?style=flat-square) ![Sentinel](https://img.shields.io/badge/Sentinel-KQL-5C2D91?style=flat-square)
+
+Investigated a real-world ransomware/extortion attack against an intentionally exposed Azure Windows/MySQL lab containing synthetic data. Reconstructed the incident, contained the host, recovered data and translated observed behavior into Sentinel analytics.
+
+| Destructive SQL operations observed | Synthetic records restored | New incident-derived detections | Total enabled analytics |
+| :---: | :---: | :---: | :---: |
+| **34** | **5,298** | **3** | **5** |
+
+**Engineering focus:** Custom telemetry ingestion, KQL analytics, detection tuning, Defender for Endpoint containment and hardened-control validation.
+
+### 02 · [Sentinel Threat Detection Pipeline — ThreatFox](https://github.com/hknapp518/sentinel-threat-detection-pipeline)
+
+![Status](https://img.shields.io/badge/Status-In_Progress-D97706?style=flat-square) ![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square) ![KQL](https://img.shields.io/badge/KQL-Detection_Engineering-5C2D91?style=flat-square)
+
+Building a threat intelligence pipeline that correlates ThreatFox indicators with network telemetry in Microsoft Sentinel.
+
+```text
+ThreatFox API → Python normalization → Azure Monitor / DCR
+                                            ↓
+                                 Log Analytics tables
+                                            ↓
+Simulated network telemetry ───────→ KQL correlation
+                                            ↓
+                              Sentinel incident validation*
+```
+
+- Implemented API ingestion, IOC normalization and Azure Monitor upload scripts.
+- Developed IP and port correlation logic using controlled, simulated network events.
+- Next: live-table correlation, confidence filtering, positive/negative detection tests and scheduled analytics validation.
+
+*Incident validation is planned. Repository currently private while development is underway.*
+
+### 03 · [Azure Healthcare Security Landing Zone](https://github.com/hknapp518/Azure-Healthcare-Security-Landing-Zone)
+
+![Azure](https://img.shields.io/badge/Azure-Cloud_Security-0078D4?style=flat-square) ![Zero Trust](https://img.shields.io/badge/Zero_Trust-Governance-334155?style=flat-square)
+
+Designed and tested a secure Azure foundation for a modeled healthcare workload. Validated Azure Policy enforcement, RBAC separation, hub-spoke networking, NSGs, Private Link, customer-managed encryption and centralized logging. Documented control failures, remediation and production-readiness gaps.
+
+### 04 · [Microsoft Sentinel SIEM & SOAR Lab](https://github.com/hknapp518/Azure-Sentinel-SIEM-SOAR-Lab)
+
+![Sentinel](https://img.shields.io/badge/Sentinel-SIEM%2FSOAR-5C2D91?style=flat-square) ![Entra](https://img.shields.io/badge/Entra_ID-Identity_Security-0078D4?style=flat-square)
+
+Explores identity-based attack scenarios, KQL analytics, Defender investigations and automated response workflows using Azure Logic Apps.
+
+### 05 · [Microsoft Purview Data Security & Governance](https://github.com/hknapp518/Microsoft-Purview-Governance-Lab)
+
+![Purview](https://img.shields.io/badge/Purview-DLP-0078D4?style=flat-square) ![Splunk](https://img.shields.io/badge/Splunk-SIEM-334155?style=flat-square)
+
+Tested sensitive information classification, custom classifiers and DLP enforcement using fictional healthcare and critical-infrastructure scenarios. Validated security telemetry through Defender XDR, Azure Event Hubs and Splunk.
 
 ---
 
-## Microsoft Security Stack
+## Technical Toolkit
+
+| Domain | Technologies |
+| --- | --- |
+| Detection & threat hunting | Microsoft Sentinel, KQL, Defender XDR, MITRE ATT&CK |
+| Cloud & identity security | Azure Policy, Entra ID, RBAC, Conditional Access, Key Vault, Private Link |
+| Automation & telemetry | Python, PowerShell, Logic Apps, Azure Monitor, DCR, Log Analytics |
+| Endpoint & data security | Defender for Endpoint, Intune, Purview, DLP |
+| Vulnerability management & SIEM | Tenable, Splunk, SPL |
+
+## Additional Engineering Projects
+
+| Project | Focus |
+| --- | --- |
+| [Enterprise AI Security Platform](https://github.com/hknapp518/Enterprise-AI-Security-Platform) | AI data protection architecture, identity and policy-driven access |
+| [Intune Endpoint Lifecycle](https://github.com/hknapp518/intune-endpoint-lifecycle) | PowerShell automation, BitLocker compliance and application deployment |
+| [Tenable Vulnerability Management](https://github.com/hknapp518/Tenable-Vulnerability-Management) | Vulnerability scanning, remediation and verification |
+
+---
 
 <div align="center">
 
-![Azure](https://img.shields.io/badge/Azure-Cloud%20Security-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-SIEM%20%2F%20SOAR-5C2D91?style=for-the-badge&logo=microsoft&logoColor=white)
-![Defender](https://img.shields.io/badge/Defender%20XDR-Endpoint%20%2F%20Identity-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
-![Entra](https://img.shields.io/badge/Entra%20ID-IAM%20%2F%20Zero%20Trust-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-
-![Intune](https://img.shields.io/badge/Intune-Endpoint%20Management-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![KQL](https://img.shields.io/badge/KQL-Detection%20Engineering-5C2D91?style=flat-square)
-![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Purview](https://img.shields.io/badge/Microsoft%20Purview-Data%20Security-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-SIEM-000000?style=flat-square&logo=splunk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-Database%20Telemetry-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Build controls. Validate detections. Investigate with evidence.**
 
 </div>
-
