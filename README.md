@@ -62,11 +62,11 @@ Simulated network telemetry ───────→ KQL correlation
 
 Designed and tested a secure Azure foundation for a modeled healthcare workload. Validated Azure Policy enforcement, RBAC separation, hub-spoke networking, NSGs, Private Link, customer-managed encryption and centralized logging. Documented control failures, remediation and production-readiness gaps.
 
-### 04 · [Microsoft Sentinel SIEM & SOAR Lab](https://github.com/hknapp518/Azure-Sentinel-SIEM-SOAR-Lab)
+### 04 · [Microsoft Entra ID Security & Identity Detection Lab](https://github.com/hknapp518/Azure-Sentinel-SIEM-SOAR-Lab)
 
-![Sentinel](https://img.shields.io/badge/Sentinel-SIEM%2FSOAR-5C2D91?style=flat-square) ![Entra](https://img.shields.io/badge/Entra_ID-Identity_Security-0078D4?style=flat-square)
+![Entra](https://img.shields.io/badge/Entra_ID-Identity_Security-0078D4?style=flat-square) ![Status](https://img.shields.io/badge/Status-Partial_Implementation-D97706?style=flat-square)
 
-Explores identity-based attack scenarios, KQL analytics, Defender investigations and automated response workflows using Azure Logic Apps.
+Documented Conditional Access, MFA, legacy authentication blocking, security groups and authentication telemetry, with an initial Sentinel failed-login analytics rule. Further identity detection validation and automated response remain planned.
 
 ### 05 · [Microsoft Purview Data Security & Governance](https://github.com/hknapp518/Microsoft-Purview-Governance-Lab)
 
