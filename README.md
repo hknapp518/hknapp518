@@ -74,10 +74,6 @@ Tested sensitive information classification, custom classifiers and DLP enforcem
 
 ---
 
-## Threat Hunting Case Studies
-
-[Explore threat hunting write-ups](threat-hunts/README.md) — investigation hypotheses, KQL queries, evidence and findings. First case study in preparation.
-
 ## Technical Toolkit
 
 | Domain | Technologies |
