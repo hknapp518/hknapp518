@@ -16,9 +16,7 @@
 
 ## About Me
 
-Cybersecurity analyst focused on building, investigating and improving security controls across the Microsoft security ecosystem. My portfolio emphasizes evidence-driven detection engineering, cloud security architecture, incident response and automation.
-
-I turn security telemetry into actionable detections, validate controls through hands-on testing, and document both outcomes and limitations.
+I'm a cybersecurity professional specializing in Microsoft Sentinel, Defender XDR, Microsoft Purview, and Azure Security. My projects are inspired by real-world security challenges I've encountered through work, research, and industry discussions. I recreate these scenarios, engineer solutions, and document the technical process and results.
 
 ## Featured Security Engineering Projects
 
@@ -75,6 +73,10 @@ Documented Conditional Access, MFA, legacy authentication blocking, security gro
 Tested sensitive information classification, custom classifiers and DLP enforcement using fictional healthcare and critical-infrastructure scenarios. Validated security telemetry through Defender XDR, Azure Event Hubs and Splunk.
 
 ---
+
+## Threat Hunting Case Studies
+
+[Explore threat hunting write-ups](threat-hunts/README.md) — investigation hypotheses, KQL queries, evidence and findings. First case study in preparation.
 
 ## Technical Toolkit
 
